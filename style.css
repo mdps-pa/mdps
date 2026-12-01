@@ -2692,3 +2692,13 @@ button.news-item.news-pinned:hover{background:linear-gradient(135deg,#fff3df 0%,
   .response-table{min-width:680px;}
   .response-table th,.response-table td{padding:13px 14px;font-size:14px;}
 }
+
+/* v202 meeting records upload date */
+.meeting-record-title{display:flex;align-items:center;gap:18px;min-width:0;}
+.meeting-record-title time{flex:0 0 auto;font-weight:700;color:var(--sage-deep);white-space:nowrap;}
+.meeting-record-title>span{min-width:0;}
+@media(max-width:620px){
+  .meeting-record-list a{align-items:flex-start;gap:12px;}
+  .meeting-record-title{align-items:flex-start;flex-direction:column;gap:4px;}
+  .meeting-record-list a>span:last-child{white-space:nowrap;}
+}
